@@ -8,3 +8,4 @@
 
 Mods non officiels, sans lien avec Skyturns. / Unofficial mods, not affiliated with Skyturns.
 Dirt Town Mod Loader : veilednet, licence MIT / MIT License.
+Microsoft Edge WebView2 : Microsoft, `licence-WebView2.txt`.
